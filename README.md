@@ -261,7 +261,3 @@ Stop Animation
 
 ## RESULT
 Thus,the experiment Implementation of Animation application using android studio executed successfully.
-
-
-## RESULT
-Thus,the experiment Implementation of Animation application using android studio executed successfully.
